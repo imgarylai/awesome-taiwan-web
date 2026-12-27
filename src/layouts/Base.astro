@@ -1,0 +1,59 @@
+---
+import '../styles/global.css';
+import { SITE } from '../site.ts';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const { title, description = SITE.tagline } = Astro.props;
+const navigation = [
+  { href: '/', label: '專案清單' },
+  { href: '/contribute/', label: '我想貢獻' },
+  { href: '/submit/', label: '投稿與許願' },
+];
+const isCurrent = (href: string) => Astro.url.pathname.replace(/\/?$/, '/') === href;
+---
+
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>{title ? `${title}｜${SITE.title}` : `${SITE.title}｜${SITE.tagline}`}</title>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="/">{SITE.title}</a>
+        <nav aria-label="主選單">
+          {navigation.map(({ href, label }) => (
+            <a href={href} aria-current={isCurrent(href) ? 'page' : undefined}>{label}</a>
+          ))}
+        </nav>
+      </div>
+    </header>
+    <main class="wrap"><slot /></main>
+    <footer>
+      <div class="wrap">
+        由 <a href={SITE.maintainer.url}>{SITE.maintainer.name}</a> 維護。
+        <a href={SITE.repoUrl}>在 GitHub 上查看原始碼</a>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<style>
+  header { border-bottom: 1px solid var(--line); }
+  .bar { display: flex; flex-wrap: wrap; gap: 0.25rem 2rem; align-items: center; padding-block: 0.75rem; }
+  .brand { margin-right: auto; color: var(--text); font-weight: 700; text-decoration: none; }
+  nav { display: flex; gap: 1.25rem; }
+  nav a { padding-block: 0.25rem; color: var(--muted); text-decoration: none; }
+  nav a:hover { color: var(--accent); }
+  nav a[aria-current] { color: var(--accent); box-shadow: 0 2px 0 var(--accent); }
+  main { padding-block: 2.5rem 4rem; }
+  footer { border-top: 1px solid var(--line); padding-block: 1.5rem; color: var(--muted); font-size: 0.875rem; }
+</style>

@@ -1,0 +1,9 @@
+name: taiwan-id-validator
+repo: enylin/taiwan-id-validator
+category: validation
+description: 驗證身分證字號、統一證號、統一編號、自然人憑證條碼，以及發票手機條碼與捐贈碼。
+descriptionEn: Zero-dependency validators for Taiwan national IDs, business numbers and e-invoice codes.
+license: MIT
+package:
+  registry: npm
+  name: taiwan-id-validator

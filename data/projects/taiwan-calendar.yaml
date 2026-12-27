@@ -1,0 +1,9 @@
+name: taiwan-calendar
+repo: imgarylai/taiwan-calendar
+category: date
+description: 依政府行政機關辦公日曆判斷某天是否上班、計算工作日，並處理期限遇假日順延。
+descriptionEn: Workday lookup and arithmetic based on Taiwan's official government office calendar.
+license: MIT
+package:
+  registry: npm
+  name: taiwan-calendar

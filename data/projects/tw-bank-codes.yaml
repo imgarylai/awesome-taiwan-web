@@ -1,0 +1,9 @@
+name: "@joelincc/tw-bank-codes"
+repo: joepspsps2/tw-bank-codes
+category: bank
+description: 用 3 碼銀行代碼與 4 碼分行代碼查名稱，資料來自財金公司開放資料並標明日期。
+descriptionEn: Taiwan bank and branch code lookup built from dated official open data.
+license: MIT
+package:
+  registry: npm
+  name: "@joelincc/tw-bank-codes"

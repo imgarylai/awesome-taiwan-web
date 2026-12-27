@@ -1,0 +1,9 @@
+name: taiwan-legal-institutions
+repo: imgarylai/taiwan-legal-institutions
+category: public-data
+description: 法院、檢察署、調解委員會、監獄等機關的名稱、地址與電話，每筆附官方出處與查證日期。
+descriptionEn: Names, addresses and phone numbers of Taiwan's legal institutions, each with a cited source.
+license: MIT
+package:
+  registry: npm
+  name: taiwan-legal-institutions

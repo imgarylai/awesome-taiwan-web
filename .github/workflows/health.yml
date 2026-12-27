@@ -1,0 +1,49 @@
+name: 每日檢查
+
+on:
+  schedule:
+    - cron: '17 19 * * *' # 臺北時間 03:17
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency: health
+
+jobs:
+  # 會執行第三方套件，所以只給讀取權限，結果交給下一個 job 寫入。
+  check:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - run: npm run health
+      - uses: actions/upload-artifact@v4
+        with:
+          name: health
+          path: data/health.json
+
+  # 這個 commit 同時會觸發 Vercel 每天重新建置。
+  commit:
+    needs: check
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: health
+          path: data
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add data/health.json
+          git commit -m 'chore: 更新每日檢查結果'
+          git push

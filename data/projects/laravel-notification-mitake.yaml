@@ -1,0 +1,10 @@
+name: laravel-notification-mitake
+repo: natsumework/laravel-notification-mitake
+category: sms
+description: 讓 Laravel 的通知功能透過三竹簡訊發送。非官方套件。
+descriptionEn: Unofficial Laravel notification channel that sends SMS through Mitake.
+license: MIT
+package:
+  registry: packagist
+  name: natsumework/laravel-notification-mitake
+  import: NotificationChannels\Mitake\MitakeChannel

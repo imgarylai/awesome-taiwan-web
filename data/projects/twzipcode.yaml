@@ -1,0 +1,10 @@
+name: twzipcode
+repo: recca0120/twzipcode
+category: address
+description: 把臺灣地址正規化，拆出縣市、鄉鎮市區與 3 碼、5 碼郵遞區號的 PHP 套件。
+descriptionEn: PHP library that normalizes Taiwan addresses and extracts county, district and zip code.
+license: MIT
+package:
+  registry: packagist
+  name: recca0120/twzipcode
+  import: Recca0120\Twzipcode\Zipcode

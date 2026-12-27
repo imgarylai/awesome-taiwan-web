@@ -1,0 +1,9 @@
+name: "@paid-tw/simpany-labor-reward"
+repo: paid-tw/simpany-labor-reward
+category: other
+description: 開立、查詢與作廢勞務報酬單，並計算代扣所得稅與二代健保補充保費。非官方 SDK。
+descriptionEn: Unofficial SDK for issuing Taiwan labor-remuneration statements via Simpany.
+license: MIT
+package:
+  registry: npm
+  name: "@paid-tw/simpany-labor-reward"

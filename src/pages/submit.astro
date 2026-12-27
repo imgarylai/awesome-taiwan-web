@@ -1,0 +1,48 @@
+---
+import Base from '../layouts/Base.astro';
+import { newIssueUrl, SITE } from '../site.ts';
+---
+
+<Base title="投稿與許願" description="推薦專案，或許願一個還沒有人做的套件。">
+  <h1>投稿與許願</h1>
+
+  <section>
+    <h2>推薦一個專案</h2>
+    <p>自己做的或別人做的都可以，符合這三點就收：</p>
+    <ul>
+      <li>有開源授權。</li>
+      <li>解決做臺灣網站時特有的問題。</li>
+      <li>網頁開發者裝了或接上就能用。</li>
+    </ul>
+    <p>課程、社群清單與一般 App 作品不收。</p>
+    <p>
+      <a href={newIssueUrl('submit.yml')}>填表單推薦</a>，或照
+      <a href={`${SITE.repoUrl}/blob/main/CONTRIBUTING.md`}>投稿說明</a>新增一個 YAML 檔並開 PR。
+    </p>
+  </section>
+
+  <section>
+    <h2>許願一個套件</h2>
+    <p>做網站時遇到臺灣特有的麻煩，卻找不到現成工具？把情境寫下來，想找題目的人會看到。</p>
+    <p><a href={newIssueUrl('wish.yml')}>填許願表單</a></p>
+  </section>
+
+  <section>
+    <h2>健康狀況怎麼判斷</h2>
+    <dl>
+      <dt>正常</dt><dd>repo 與連結都在，套件裝得起來、匯入得了，12 個月內有更新。</dd>
+      <dt>留意</dt><dd>超過 12 個月沒更新、repo 已封存或搬家、示範頁失效，或授權與記載不同。</dd>
+      <dt>有問題</dt><dd>repo 不見了，或套件裝不起來。</dd>
+      <dt>待檢查</dt><dd>剛收錄，還沒跑過每日檢查。</dd>
+    </dl>
+    <p>{SITE.maintainer.name} 自己的專案用同一套標準，並標示「本站維護者的專案」。</p>
+  </section>
+</Base>
+
+<style>
+  section { max-width: 40rem; margin-top: 2.5rem; }
+  ul { padding-left: 1.25rem; }
+  dl { display: grid; grid-template-columns: 4rem minmax(0, 1fr); gap: 0.5rem 1rem; }
+  dt { font-weight: 600; }
+  dd { margin: 0; }
+</style>

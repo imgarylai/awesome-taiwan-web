@@ -1,0 +1,11 @@
+name: tw-address-tools
+repo: chiakich/tw-address-tools
+category: address
+description: 從使用者貼上的整串地址查出郵遞區號，也能翻成英文地址，全部在瀏覽器端完成。
+descriptionEn: Fuzzy zip code lookup and English translation for raw Taiwan address strings, client-side.
+license: MIT
+licenseNote: 內含的地址資料來自中華郵政，依其 3+3 郵遞區號公開授權聲明散布
+demo: https://zipcode.chiaki.ch/
+package:
+  registry: npm
+  name: tw-address-tools

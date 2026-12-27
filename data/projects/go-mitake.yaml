@@ -1,0 +1,9 @@
+name: go-mitake
+repo: minchao/go-mitake
+category: sms
+description: 三竹簡訊 v2 API 的 Go 套件，可發送簡訊、查詢餘額與發送狀態。
+descriptionEn: Go client for the Mitake SMS v2 API, including balance and delivery status queries.
+license: MIT
+package:
+  registry: go
+  name: github.com/minchao/go-mitake/v2

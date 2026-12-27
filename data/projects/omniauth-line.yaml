@@ -1,0 +1,9 @@
+name: omniauth-line
+repo: kazasiki/omniauth-line
+category: login
+description: 在 Rails 等 Ruby 網站加上 LINE 登入的 OmniAuth 策略，支援 LINE Login v2.1。
+descriptionEn: OmniAuth strategy that adds LINE Login v2.1 to Rails and other Ruby web apps.
+license: MIT
+package:
+  registry: rubygems
+  name: omniauth-line

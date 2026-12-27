@@ -1,0 +1,10 @@
+name: taiwan-validator
+repo: imgarylai/taiwan-validator
+category: validation
+description: 驗證身分證字號、居留證、統一編號、手機、車牌、發票載具等號碼，部分可解析出性別與地區。
+descriptionEn: Validate and parse Taiwan IDs, business numbers, phone numbers, plates and e-invoice carriers.
+license: MIT
+demo: https://laigary.com/labs/taiwan-validator
+package:
+  registry: npm
+  name: taiwan-validator

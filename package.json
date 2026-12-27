@@ -1,0 +1,28 @@
+{
+  "name": "awesome-taiwan-web",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "sync": "node scripts/sync-github.ts",
+    "dev": "astro dev",
+    "build": "npm run sync && astro build",
+    "preview": "astro preview",
+    "readme": "node scripts/generate-readme.ts",
+    "health": "node scripts/check-health.ts",
+    "test": "node --test",
+    "typecheck": "astro check"
+  },
+  "dependencies": {
+    "astro": "7.5.3",
+    "yaml": "2.9.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "@types/node": "26.6.12",
+    "typescript": "6.0.3"
+  }
+}

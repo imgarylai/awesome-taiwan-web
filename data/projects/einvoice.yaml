@@ -1,0 +1,9 @@
+name: "@paid-tw/einvoice"
+repo: paid-tw/einvoice
+category: einvoice
+description: 開立、作廢、折讓與查詢電子發票，支援綠界、ezPay、Amego 等加值中心。
+descriptionEn: Issue, void and query Taiwan e-invoices through one interface across multiple providers.
+license: MIT
+package:
+  registry: npm
+  name: "@paid-tw/einvoice"

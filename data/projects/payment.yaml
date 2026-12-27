@@ -1,0 +1,9 @@
+name: "@paid-tw/payment"
+repo: paid-tw/payment
+category: payment
+description: 一套共用介面串接綠界、藍新、PAYUNi 與 LINE Pay，換金流商不必重寫結帳邏輯。
+descriptionEn: One TypeScript interface for Taiwan payment gateways (ECPay, NewebPay, PAYUNi, LINE Pay).
+license: MIT
+package:
+  registry: npm
+  name: "@paid-tw/payment"

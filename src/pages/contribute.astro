@@ -1,0 +1,106 @@
+---
+import { loadProjects } from '../catalog/catalog.ts';
+import { readGithubSnapshot, type Difficulty } from '../catalog/github.ts';
+import { formatDate } from '../format.ts';
+import Base from '../layouts/Base.astro';
+
+const DIFFICULTIES: Record<Difficulty, string> = {
+  'good-first-issue': '適合新手',
+  'help-wanted': '徵求協助',
+  unlabeled: '未標示',
+};
+const difficultyIds = Object.keys(DIFFICULTIES) as Difficulty[];
+
+const { repos } = readGithubSnapshot();
+const issues = loadProjects()
+  .flatMap((project) => {
+    const repo = repos[project.slug];
+    if (!repo?.found) return [];
+    return repo.issues.map((issue) => ({ ...issue, project, language: repo.language ?? '其他' }));
+  })
+  .sort(
+    (a, b) =>
+      difficultyIds.indexOf(a.difficulty) - difficultyIds.indexOf(b.difficulty) ||
+      Number(b.project.isFeatured) - Number(a.project.isFeatured) ||
+      b.updatedAt.localeCompare(a.updatedAt),
+  );
+const languages = [...new Set(issues.map((issue) => issue.language))];
+---
+
+<Base title="我想貢獻" description="收錄專案目前開放的 issue，可依程式語言與難度篩選。">
+  <h1>我想貢獻</h1>
+  <p class="intro">
+    這裡列出收錄專案目前開放的 issue。難度來自各專案自己加的標籤；動手前先在 issue 留言，確認沒有人在做。
+  </p>
+
+  <form>
+    <label>程式語言
+      <select name="language">
+        <option value="">全部</option>
+        {languages.map((language) => <option>{language}</option>)}
+      </select>
+    </label>
+    <label>難度
+      <select name="difficulty">
+        <option value="">全部</option>
+        {difficultyIds.map((id) => <option value={id}>{DIFFICULTIES[id]}</option>)}
+      </select>
+    </label>
+    <output>共 {issues.length} 個</output>
+  </form>
+
+  <ul class="issues">
+    {issues.map((issue) => (
+      <li data-language={issue.language} data-difficulty={issue.difficulty}>
+        <a href={issue.url}>{issue.title}</a>
+        <div class="meta">
+          <span class:list={['tag', { accent: issue.difficulty !== 'unlabeled' }]}>{DIFFICULTIES[issue.difficulty]}</span>
+          <span>{issue.project.name} #{issue.number}</span>
+          <span>{issue.language}</span>
+          <span>{formatDate(issue.updatedAt)} 更新</span>
+        </div>
+      </li>
+    ))}
+  </ul>
+  <p id="empty" hidden={issues.length > 0}>
+    目前沒有符合的 issue。可以放寬條件，或<a href="/submit/">許願一個套件</a>。
+  </p>
+</Base>
+
+<script>
+  const form = document.querySelector('form')!;
+  const items = [...document.querySelectorAll<HTMLElement>('.issues li')];
+
+  function applyFilters() {
+    const filters = new FormData(form);
+    const language = filters.get('language');
+    const difficulty = filters.get('difficulty');
+    let count = 0;
+    for (const item of items) {
+      const isMatch =
+        (!language || item.dataset.language === language) &&
+        (!difficulty || item.dataset.difficulty === difficulty);
+      item.hidden = !isMatch;
+      if (isMatch) count++;
+    }
+    form.querySelector('output')!.textContent = `共 ${count} 個`;
+    document.getElementById('empty')!.hidden = count > 0;
+  }
+
+  form.addEventListener('change', applyFilters);
+  form.addEventListener('submit', (event) => event.preventDefault());
+  // 重新整理或返回上一頁時，瀏覽器會還原選單的值。
+  window.addEventListener('pageshow', applyFilters);
+</script>
+
+<style>
+  .intro { max-width: 40rem; margin: 0.75rem 0 2rem; color: var(--muted); }
+  form { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; align-items: center; padding: 0.75rem 1rem; border-radius: 4px; background: var(--surface); }
+  label { display: flex; gap: 0.5rem; align-items: center; }
+  select { padding: 0.375rem 0.5rem; border: 1px solid var(--line); border-radius: 4px; background: var(--bg); color: var(--text); font: inherit; }
+  output { margin-left: auto; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .issues { margin: 0.5rem 0 0; padding: 0; list-style: none; }
+  .issues li { padding-block: 1rem; border-bottom: 1px solid var(--line); }
+  .issues a { font-weight: 600; overflow-wrap: anywhere; }
+  .meta { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin-top: 0.375rem; color: var(--muted); font-size: 0.875rem; }
+</style>

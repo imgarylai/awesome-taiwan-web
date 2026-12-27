@@ -1,0 +1,10 @@
+name: "@simoko/tw-zip"
+repo: supra126/tw-zip
+category: address
+description: 查詢 3 碼與 6 碼郵遞區號，附 React、Vue、Svelte、SolidJS、Angular 的連動選單支援。
+descriptionEn: 3- and 6-digit Taiwan postal code lookup with bindings for the major front-end frameworks.
+license: MIT
+demo: https://supra126.github.io/tw-zip/react/
+package:
+  registry: npm
+  name: "@simoko/tw-zip"

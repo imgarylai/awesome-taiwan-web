@@ -1,0 +1,10 @@
+name: laravel-newebpay
+repo: ycs77/laravel-newebpay
+category: payment
+description: 在 Laravel 串接藍新金流：多功能收款、交易查詢、退款與信用卡定期定額。
+descriptionEn: NewebPay integration for Laravel, covering checkout, queries, refunds and recurring charges.
+license: MIT
+package:
+  registry: packagist
+  name: ycs77/laravel-newebpay
+  import: Ycs77\NewebPay\Factory

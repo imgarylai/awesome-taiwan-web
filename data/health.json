@@ -1,0 +1,138 @@
+{
+  "ecpay-logistics": {
+    "package": {
+      "ok": true,
+      "checkedAt": "2026-12-27T03:54:26.509Z"
+    }
+  },
+  "einvoice": {
+    "package": {
+      "ok": true,
+      "checkedAt": "2026-12-27T03:54:26.510Z"
+    }
+  },
+  "go-mitake": {
+    "package": {
+      "ok": true,
+      "checkedAt": "2026-12-27T03:54:26.510Z"
+    }
+  },
+  "laravel-newebpay": {
+    "package": {
+      "ok": true,
+      "checkedAt": "2026-12-27T03:54:00.285Z"
+    }
+  },
+  "laravel-notification-mitake": {
+    "package": {
+      "ok": true,
+      "checkedAt": "2026-12-27T03:54:00.298Z"
+    }
+  },
+  "omniauth-line": {
+    "package": {
+      "ok": true,
+      "checkedAt": "2026-12-27T03:54:26.582Z"
+    }
+  },
+  "payment": {
+    "package": {
+      "ok": true,
+      "checkedAt": "2026-12-27T03:54:27.973Z"
+    }
+  },
+  "simpany-labor-reward": {
+    "package": {
+      "ok": true,
+      "checkedAt": "2026-12-27T03:54:28.297Z"
+    }
+  },
+  "taiwan-calendar": {
+    "package": {
+      "ok": true,
+      "checkedAt": "2026-12-27T03:54:28.969Z"
+    }
+  },
+  "taiwan-id-validator": {
+    "package": {
+      "ok": true,
+      "checkedAt": "2026-12-27T03:54:29.368Z"
+    }
+  },
+  "taiwan-legal-institutions": {
+    "package": {
+      "ok": true,
+      "checkedAt": "2026-12-27T03:54:30.038Z"
+    }
+  },
+  "taiwan-validator": {
+    "package": {
+      "ok": true,
+      "checkedAt": "2026-12-27T03:54:30.785Z"
+    },
+    "demo": {
+      "ok": true,
+      "checkedAt": "2026-12-27T03:54:30.814Z"
+    }
+  },
+  "tw-address-tools": {
+    "package": {
+      "ok": true,
+      "checkedAt": "2026-12-27T03:54:31.219Z"
+    },
+    "demo": {
+      "ok": true,
+      "checkedAt": "2026-12-27T03:54:31.220Z"
+    }
+  },
+  "tw-bank-codes": {
+    "package": {
+      "ok": true,
+      "checkedAt": "2026-12-27T03:54:31.656Z"
+    }
+  },
+  "tw-roc-date": {
+    "package": {
+      "ok": true,
+      "checkedAt": "2026-12-27T03:54:32.371Z"
+    }
+  },
+  "tw-ubn": {
+    "package": {
+      "ok": true,
+      "checkedAt": "2026-12-27T03:54:32.497Z"
+    }
+  },
+  "tw-zip": {
+    "package": {
+      "ok": true,
+      "checkedAt": "2026-12-27T03:54:33.083Z"
+    },
+    "demo": {
+      "ok": true,
+      "checkedAt": "2026-12-27T03:54:33.084Z"
+    }
+  },
+  "twdiw-verify": {
+    "package": {
+      "ok": true,
+      "checkedAt": "2026-12-27T03:54:33.304Z"
+    }
+  },
+  "twzipcode": {
+    "package": {
+      "ok": true,
+      "checkedAt": "2026-12-27T03:54:00.765Z"
+    }
+  },
+  "use-tw-zipcode": {
+    "package": {
+      "ok": true,
+      "checkedAt": "2026-12-27T03:54:33.320Z"
+    },
+    "demo": {
+      "ok": true,
+      "checkedAt": "2026-12-27T03:54:33.320Z"
+    }
+  }
+}

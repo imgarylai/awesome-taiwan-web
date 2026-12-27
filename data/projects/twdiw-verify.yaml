@@ -1,0 +1,9 @@
+name: "@biglup/twdiw-verify"
+repo: Biglup/twdiw-verify
+category: login
+description: 在自己的伺服器驗證數位憑證皮夾出示的憑證，不必連外部服務。目前是 0.1 早期版本。
+descriptionEn: Verify Taiwan Digital Identity Wallet credentials and presentations offline. Early 0.1 release.
+license: Apache-2.0
+package:
+  registry: npm
+  name: "@biglup/twdiw-verify"

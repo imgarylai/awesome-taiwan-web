@@ -1,0 +1,9 @@
+name: "@joelincc/tw-roc-date"
+repo: joepspsps2/tw-roc-date
+category: date
+description: 讀懂各種民國日期寫法、輸出申報用格式，並正確算出「臺北的今天」。
+descriptionEn: Parse and format ROC (Minguo) dates, with Taipei-aware "today" and safe month arithmetic.
+license: MIT
+package:
+  registry: npm
+  name: "@joelincc/tw-roc-date"

@@ -1,0 +1,10 @@
+name: "@paid-tw/ubn"
+repo: paid-tw/tw-ubn
+category: validation
+description: 結帳時輸入統一編號，自動帶出公司抬頭；資料每日更新，查詢服務部署在自己的 Cloudflare。
+descriptionEn: Look up a company title from its Taiwan business number, backed by a daily open dataset you host.
+license: MIT
+licenseNote: 資料集另依政府資料開放授權條款第 1 版，使用時須標示出處
+package:
+  registry: npm
+  name: "@paid-tw/ubn"

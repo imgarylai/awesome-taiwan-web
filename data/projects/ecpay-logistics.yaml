@@ -1,0 +1,9 @@
+name: "@carllee1983/ecpay-logistics"
+repo: CarlLee1983/ecpay-logistics-node
+category: logistics
+description: 串接綠界物流：超商取貨、黑貓與郵局宅配、門市電子地圖、託運單列印。非官方 SDK。
+descriptionEn: Unofficial ECPay Logistics SDK for store pickup, home delivery, store maps and waybills.
+license: MIT
+package:
+  registry: npm
+  name: "@carllee1983/ecpay-logistics"

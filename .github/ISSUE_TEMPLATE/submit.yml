@@ -1,0 +1,50 @@
+name: 推薦專案
+description: 推薦一個做臺灣網站會用到的開源工具或資料
+title: "推薦："
+labels: [submission]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub 網址
+      placeholder: https://github.com/owner/name
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 分類
+      options:
+        - 金流
+        - 電子發票
+        - 表單驗證
+        - 地址與郵遞區號
+        - 銀行代碼
+        - 日期與工作日
+        - 物流
+        - 登入與身分
+        - 簡訊通知
+        - 公共資料
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: package
+    attributes:
+      label: 套件名稱
+      description: 有發佈到 npm、Packagist 等平台的話請填
+  - type: textarea
+    id: description
+    attributes:
+      label: 它解決什麼問題？
+      description: 一兩句話就好
+    validations:
+      required: true
+  - type: checkboxes
+    id: criteria
+    attributes:
+      label: 確認
+      options:
+        - label: 有開源授權
+          required: true
+        - label: 我是這個專案的作者或維護者

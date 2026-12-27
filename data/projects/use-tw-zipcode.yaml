@@ -1,0 +1,10 @@
+name: use-tw-zipcode
+repo: imgarylai/use-tw-zipcode
+category: address
+description: 做縣市、行政區連動選單的 React Hook，選完自動得到郵遞區號，樣式由你決定。
+descriptionEn: Headless React hook for city and district selects that resolves the Taiwan zip code.
+license: MIT
+demo: https://laigary.com/labs/use-tw-zipcode
+package:
+  registry: npm
+  name: use-tw-zipcode
