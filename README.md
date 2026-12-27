@@ -137,3 +137,7 @@ Open-source tools and data for building websites in Taiwan.
 - 許願：[寫下你希望有人做的套件](https://github.com/imgarylai/awesome-taiwan-web/issues/new?template=wish.yml)。
 
 本清單由 [Gary Lai](https://github.com/imgarylai) 維護。維護者自己的專案用同一套標準，並標示「本站維護者的專案」。
+
+## 授權
+
+清單內容（`data/` 與本文件）以 [CC0 1.0](data/LICENSE) 釋出，程式碼以 [MIT](LICENSE) 授權。收錄的專案各有自己的授權，見每筆標示。

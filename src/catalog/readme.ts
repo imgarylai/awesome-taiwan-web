@@ -41,5 +41,9 @@ ${groups.map((group) => `## ${group.name}\n\n${group.projects.map(renderProject)
 - 許願：[寫下你希望有人做的套件](${newIssueUrl('wish.yml')})。
 
 本清單由 [${SITE.maintainer.name}](${SITE.maintainer.url}) 維護。維護者自己的專案用同一套標準，並標示「本站維護者的專案」。
+
+## 授權
+
+清單內容（\`data/\` 與本文件）以 [CC0 1.0](data/LICENSE) 釋出，程式碼以 [MIT](LICENSE) 授權。收錄的專案各有自己的授權，見每筆標示。
 `;
 }
