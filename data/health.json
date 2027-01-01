@@ -2,137 +2,137 @@
   "ecpay-logistics": {
     "package": {
       "ok": true,
-      "checkedAt": "2026-12-31T00:27:39.280Z"
+      "checkedAt": "2027-01-01T00:28:14.036Z"
     }
   },
   "einvoice": {
     "package": {
       "ok": true,
-      "checkedAt": "2026-12-31T00:27:39.280Z"
+      "checkedAt": "2027-01-01T00:28:14.036Z"
     }
   },
   "go-mitake": {
     "package": {
       "ok": true,
-      "checkedAt": "2026-12-31T00:27:39.280Z"
+      "checkedAt": "2027-01-01T00:28:14.036Z"
     }
   },
   "laravel-newebpay": {
     "package": {
       "ok": true,
-      "checkedAt": "2026-12-31T00:27:39.280Z"
+      "checkedAt": "2027-01-01T00:28:14.036Z"
     }
   },
   "laravel-notification-mitake": {
     "package": {
       "ok": true,
-      "checkedAt": "2026-12-31T00:27:40.553Z"
+      "checkedAt": "2027-01-01T00:28:15.396Z"
     }
   },
   "omniauth-line": {
     "package": {
       "ok": true,
-      "checkedAt": "2026-12-31T00:27:40.791Z"
+      "checkedAt": "2027-01-01T00:28:15.593Z"
     }
   },
   "payment": {
     "package": {
       "ok": true,
-      "checkedAt": "2026-12-31T00:27:43.054Z"
+      "checkedAt": "2027-01-01T00:28:17.964Z"
     }
   },
   "simpany-labor-reward": {
     "package": {
       "ok": true,
-      "checkedAt": "2026-12-31T00:27:43.841Z"
+      "checkedAt": "2027-01-01T00:28:18.675Z"
     }
   },
   "taiwan-calendar": {
     "package": {
       "ok": true,
-      "checkedAt": "2026-12-31T00:27:44.221Z"
+      "checkedAt": "2027-01-01T00:28:19.214Z"
     }
   },
   "taiwan-id-validator": {
     "package": {
       "ok": true,
-      "checkedAt": "2026-12-31T00:27:44.703Z"
+      "checkedAt": "2027-01-01T00:28:19.484Z"
     }
   },
   "taiwan-legal-institutions": {
     "package": {
       "ok": true,
-      "checkedAt": "2026-12-31T00:27:45.027Z"
+      "checkedAt": "2027-01-01T00:28:19.816Z"
     }
   },
   "taiwan-validator": {
     "package": {
       "ok": true,
-      "checkedAt": "2026-12-31T00:27:45.150Z"
+      "checkedAt": "2027-01-01T00:28:20.029Z"
     },
     "demo": {
       "ok": true,
-      "checkedAt": "2026-12-31T00:27:45.182Z"
+      "checkedAt": "2027-01-01T00:28:20.086Z"
     }
   },
   "tw-address-tools": {
     "package": {
       "ok": true,
-      "checkedAt": "2026-12-31T00:27:45.634Z"
+      "checkedAt": "2027-01-01T00:28:20.425Z"
     },
     "demo": {
       "ok": true,
-      "checkedAt": "2026-12-31T00:27:45.636Z"
+      "checkedAt": "2027-01-01T00:28:20.427Z"
     }
   },
   "tw-bank-codes": {
     "package": {
       "ok": true,
-      "checkedAt": "2026-12-31T00:27:45.999Z"
+      "checkedAt": "2027-01-01T00:28:20.883Z"
     }
   },
   "tw-roc-date": {
     "package": {
       "ok": true,
-      "checkedAt": "2026-12-31T00:27:46.269Z"
+      "checkedAt": "2027-01-01T00:28:21.221Z"
     }
   },
   "tw-ubn": {
     "package": {
       "ok": true,
-      "checkedAt": "2026-12-31T00:27:46.965Z"
+      "checkedAt": "2027-01-01T00:28:21.813Z"
     }
   },
   "tw-zip": {
     "package": {
       "ok": true,
-      "checkedAt": "2026-12-31T00:27:47.104Z"
+      "checkedAt": "2027-01-01T00:28:22.144Z"
     },
     "demo": {
       "ok": true,
-      "checkedAt": "2026-12-31T00:27:47.106Z"
+      "checkedAt": "2027-01-01T00:28:22.146Z"
     }
   },
   "twdiw-verify": {
     "package": {
       "ok": true,
-      "checkedAt": "2026-12-31T00:27:47.809Z"
+      "checkedAt": "2027-01-01T00:28:22.548Z"
     }
   },
   "twzipcode": {
     "package": {
       "ok": true,
-      "checkedAt": "2026-12-31T00:27:48.626Z"
+      "checkedAt": "2027-01-01T00:28:23.290Z"
     }
   },
   "use-tw-zipcode": {
     "package": {
       "ok": true,
-      "checkedAt": "2026-12-31T00:27:48.862Z"
+      "checkedAt": "2027-01-01T00:28:23.471Z"
     },
     "demo": {
       "ok": true,
-      "checkedAt": "2026-12-31T00:27:48.863Z"
+      "checkedAt": "2027-01-01T00:28:23.473Z"
     }
   }
 }
